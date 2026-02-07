@@ -1,0 +1,11 @@
+{
+  "id": "goldweaver",
+  "name": "Goldweaver Shen Level",
+  "version": "2.0.1",
+  "minAppVersion": "0.15.0",
+  "description": "Gamified PKM tracker with Cultivation System. Actively rate your notes, earn XP, level up through 9 cultivation stages. Track progress with Shen Points (passive) and Cultivation XP (active).",
+  "author": "Dr. Jochen Kulow",
+  "authorUrl": "https://github.com/pyjoku",
+  "isDesktopOnly": false,
+  "main": "main.js"
+}
